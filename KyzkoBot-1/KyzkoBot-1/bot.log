@@ -1,0 +1,333 @@
+[2025-08-07T20:58:01.171Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T20:58:26.488Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T20:59:08.251Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T20:59:13.890Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:00:13.762Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:00:16.991Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:00:17.085Z] [ERROR] Error en intento 1: Failed to launch the browser process!
+[1691:1691:0807/210017.079179:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /home/runner/workspace/.wwebjs_auth/session/SingletonLock: File exists (17)
+[1691:1691:0807/210017.079651:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:00:22.181Z] [ERROR] Error en intento 2: Failed to launch the browser process!
+[1743:1743:0807/210022.175772:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /home/runner/workspace/.wwebjs_auth/session/SingletonLock: File exists (17)
+[1743:1743:0807/210022.176345:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:00:27.292Z] [ERROR] Error en intento 3: Failed to launch the browser process!
+[1780:1780:0807/210027.282665:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /home/runner/workspace/.wwebjs_auth/session/SingletonLock: File exists (17)
+[1780:1780:0807/210027.283782:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:00:28.889Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:00:34.502Z] [ERROR] Error en intento 1: Protocol error (Runtime.callFunctionOn): Target closed.
+[2025-08-07T21:00:44.736Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:01:44.548Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:02:04.532Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:02:24.536Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:02:44.541Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:03:04.542Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:04:15.309Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:05:15.311Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:05:24.744Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:05:29.137Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:05:35.314Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:05:54.504Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:05:55.328Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:05:59.502Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:06:15.320Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:06:35.322Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:06:54.900Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:06:59.957Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:07:59.836Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:08:19.809Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:08:39.813Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:08:49.218Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:08:54.088Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:09:53.957Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:10:13.936Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:10:33.938Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:10:53.987Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:10:59.284Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:11:59.117Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:12:19.078Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:12:39.084Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:12:42.346Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:12:47.432Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:13:47.293Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:14:07.269Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:14:27.273Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:14:47.275Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:14:57.180Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:15:02.031Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:16:01.851Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:16:21.854Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:16:41.858Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:17:01.882Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:17:21.859Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:18:32.586Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:19:32.597Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:19:52.588Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:20:12.593Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:20:32.596Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:20:52.598Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:22:03.532Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:23:03.532Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:23:23.535Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:23:43.539Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:24:03.550Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:24:23.545Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:25:34.451Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:26:34.453Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:26:54.453Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:27:14.457Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:27:34.461Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:27:54.470Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:28:25.466Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:28:25.568Z] [ERROR] Error en intento 1: Failed to launch the browser process!
+[6852:6852:0807/212825.560954:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[6852:6852:0807/212825.561428:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:28:35.663Z] [ERROR] Error en intento 2: Failed to launch the browser process!
+[6872:6872:0807/212835.657986:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[6872:6872:0807/212835.658506:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:28:45.770Z] [ERROR] Error en intento 3: Failed to launch the browser process!
+[6890:6890:0807/212845.764543:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[6890:6890:0807/212845.765104:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:28:47.430Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:28:51.124Z] [ERROR] Error en intento 1: Protocol error (Runtime.callFunctionOn): Target closed.
+[2025-08-07T21:28:54.324Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:28:58.703Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:29:58.585Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:30:18.552Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:30:38.558Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:30:58.619Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:31:18.557Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:31:48.522Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:31:48.688Z] [ERROR] Error en intento 1: Failed to launch the browser process!
+[7933:7933:0807/213148.681236:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[7933:7933:0807/213148.681741:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:31:58.791Z] [ERROR] Error en intento 2: Failed to launch the browser process!
+[7973:7973:0807/213158.785285:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[7973:7973:0807/213158.785743:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:32:08.895Z] [ERROR] Error en intento 3: Failed to launch the browser process!
+[7985:7985:0807/213208.890696:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[7985:7985:0807/213208.891252:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:32:10.365Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:32:14.682Z] [ERROR] Error en intento 1: Protocol error (Runtime.callFunctionOn): Target closed.
+[2025-08-07T21:32:16.588Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:32:21.092Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:33:20.975Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:33:40.947Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:34:00.950Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:34:20.950Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:34:40.952Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:35:51.738Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:36:51.744Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:37:11.745Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:37:31.752Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:37:51.752Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:38:11.756Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:39:22.449Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:40:22.449Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:40:42.450Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:41:02.454Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:41:22.460Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:41:42.458Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:42:53.955Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:43:53.959Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:44:13.962Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:44:33.963Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:44:53.964Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:45:13.968Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:45:14.955Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:45:15.057Z] [ERROR] Error en intento 1: Failed to launch the browser process!
+[10051:10051:0807/214515.047414:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[10051:10051:0807/214515.050924:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:45:25.155Z] [ERROR] Error en intento 2: Failed to launch the browser process!
+[10097:10097:0807/214525.148824:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[10097:10097:0807/214525.149302:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:45:35.262Z] [ERROR] Error en intento 3: Failed to launch the browser process!
+[10109:10109:0807/214535.256958:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[10109:10109:0807/214535.257401:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:45:37.052Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:45:42.842Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:46:42.679Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:47:02.658Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:47:22.659Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:47:42.663Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:48:02.662Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:49:06.860Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:49:12.094Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:50:11.962Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:50:31.930Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:50:51.933Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:51:11.934Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:51:31.937Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:52:42.679Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:53:42.684Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:54:02.693Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:54:18.314Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:54:18.439Z] [ERROR] Error en intento 1: Failed to launch the browser process!
+[1143:1143:0807/215418.431369:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[1143:1143:0807/215418.431866:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:54:22.695Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:54:28.541Z] [ERROR] Error en intento 2: Failed to launch the browser process!
+[1183:1183:0807/215428.535339:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[1183:1183:0807/215428.535960:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:54:38.655Z] [ERROR] Error en intento 3: Failed to launch the browser process!
+[1195:1195:0807/215438.649124:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[1195:1195:0807/215438.649833:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:54:40.211Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:54:45.594Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:55:30.856Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:55:35.123Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:56:34.989Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:56:54.962Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:57:00.534Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:57:00.657Z] [ERROR] Error en intento 1: Failed to launch the browser process!
+[2021:2021:0807/215700.649052:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[2021:2021:0807/215700.649952:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:57:10.760Z] [ERROR] Error en intento 2: Failed to launch the browser process!
+[2085:2085:0807/215710.751527:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[2085:2085:0807/215710.752086:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:57:14.969Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:57:20.867Z] [ERROR] Error en intento 3: Failed to launch the browser process!
+[2116:2116:0807/215720.861989:ERROR:chrome/browser/process_singleton_posix.cc:340] Failed to create /tmp/chrome-user-data/SingletonLock: File exists (17)
+[2116:2116:0807/215720.862600:ERROR:chrome/app/chrome_main_delegate.cc:530] Failed to create a ProcessSingleton for your profile directory. This means that running multiple instances would start multiple browser processes rather than opening a new window in the existing process. Aborting now to avoid profile corruption.
+
+
+TROUBLESHOOTING: https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md
+
+[2025-08-07T21:57:22.553Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:57:27.612Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:57:44.115Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T21:57:48.318Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:58:48.155Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:59:08.132Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:59:28.133Z] [INFO] QR code generado para autenticación
+[2025-08-07T21:59:48.139Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:00:08.161Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:00:09.323Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T22:00:13.502Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:00:39.151Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T22:00:43.016Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:01:19.020Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:01:39.509Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T22:01:43.118Z] [ERROR] Error en intento 1: Protocol error (Runtime.addBinding): Target closed.
+[2025-08-07T22:01:44.644Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T22:01:48.322Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:02:48.203Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:03:08.181Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:03:28.185Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:03:48.190Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:04:08.188Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:05:18.893Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:06:14.850Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:06:18.519Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:07:18.417Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:07:40.625Z] [INFO] Bot iniciado correctamente
+[2025-08-07T22:07:40.629Z] [INFO] Servidor keep-alive iniciado en puerto 5000
+[2025-08-07T22:07:50.412Z] [INFO] Mensaje de Ariel Garcias Gonzalez: Si sale la de duendes de laberinto normal me avisan mi gente
+[2025-08-07T22:09:33.522Z] [INFO] Mensaje de null: 
+[2025-08-07T22:10:13.923Z] [INFO] Mensaje de kyzko bot: /menu
+[2025-08-07T22:10:13.924Z] [INFO] Ejecutando comando: menu
+[2025-08-07T22:10:14.853Z] [INFO] Menú principal enviado con imagen del bot
+[2025-08-07T22:11:26.517Z] [INFO] Mensaje con media de kyzko bot
+[2025-08-07T22:11:33.053Z] [INFO] Mensaje de kyzko bot: /stiker
+[2025-08-07T22:12:40.849Z] [INFO] Mensaje de kyzko bot: /sticker
+[2025-08-07T22:12:40.849Z] [INFO] Ejecutando comando: sticker
+[2025-08-07T22:13:06.707Z] [INFO] Mensaje con media de kyzko bot
+[2025-08-07T22:13:06.707Z] [INFO] Ejecutando comando: sticker (con imagen)
+[2025-08-07T22:13:06.816Z] [ERROR] Error creando sticker desde imagen: Bad header (not RIFF)
+[2025-08-07T22:13:30.452Z] [INFO] Mensaje de kyzko bot: /alanegra
+[2025-08-07T22:13:30.453Z] [INFO] Ejecutando comando: alanegra
+[2025-08-07T22:13:32.605Z] [INFO] Imagen de Alanegra enviada
+[2025-08-07T22:14:13.399Z] [INFO] Mensaje de kyzko bot: /alanegra
+[2025-08-07T22:14:13.400Z] [INFO] Ejecutando comando: alanegra
+[2025-08-07T22:14:13.620Z] [INFO] Imagen de Alanegra enviada
+[2025-08-07T22:14:23.663Z] [INFO] Mensaje de kyzko bot: /alaescarcha
+[2025-08-07T22:14:23.663Z] [INFO] Ejecutando comando: alaescarcha
+[2025-08-07T22:14:24.604Z] [INFO] Imagen de Alaescarcha enviada
+[2025-08-07T22:15:05.896Z] [INFO] Mensaje de kyzko bot: /hora
+[2025-08-07T22:15:05.897Z] [INFO] Ejecutando comando: hora
+[2025-08-07T22:15:06.057Z] [INFO] Horarios mundiales enviados (servidor Perú): 17:15:05
+[2025-08-07T22:18:06.420Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T22:18:06.420Z] [INFO] Chromium encontrado en: /nix/store/qa9cnw4v5xkxyip6mb9kxqfq1z4x2dx1-chromium-138.0.7204.100/bin/chromium
+[2025-08-07T22:18:14.986Z] [ERROR] Error en intento 1: Protocol error (Network.setUserAgentOverride): Session closed. Most likely the page has been closed.
+[2025-08-07T22:18:15.054Z] [ERROR] Error en intento 1: Protocol error (Network.setUserAgentOverride): Session closed. Most likely the page has been closed.
+[2025-08-07T22:18:28.649Z] [ERROR] Error en intento 2: Protocol error (Network.setUserAgentOverride): Session closed. Most likely the page has been closed.
+[2025-08-07T22:18:28.796Z] [ERROR] Error en intento 2: Protocol error (Network.setUserAgentOverride): Session closed. Most likely the page has been closed.
+[2025-08-07T22:18:52.808Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:18:53.205Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:19:52.378Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:19:52.735Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:20:12.379Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:20:12.723Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:20:32.383Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:20:32.726Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:20:52.388Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:20:52.730Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:21:12.392Z] [INFO] QR code generado para autenticación
+[2025-08-07T22:21:12.733Z] [INFO] QR code generado para autenticación

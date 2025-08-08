@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="#1a1a2e" stroke="#16213e" stroke-width="3"/>
+  
+  <!-- Robot Head -->
+  <rect x="60" y="50" width="80" height="70" rx="15" fill="#0f3460" stroke="#e94560" stroke-width="2"/>
+  
+  <!-- Eyes -->
+  <circle cx="80" cy="75" r="8" fill="#e94560"/>
+  <circle cx="120" cy="75" r="8" fill="#e94560"/>
+  <circle cx="80" cy="75" r="4" fill="#ffffff"/>
+  <circle cx="120" cy="75" r="4" fill="#ffffff"/>
+  
+  <!-- Antenna -->
+  <line x1="100" y1="50" x2="100" y2="30" stroke="#e94560" stroke-width="3"/>
+  <circle cx="100" cy="30" r="5" fill="#e94560"/>
+  
+  <!-- Mouth -->
+  <rect x="85" y="95" width="30" height="8" rx="4" fill="#e94560"/>
+  
+  <!-- Body -->
+  <rect x="70" y="120" width="60" height="50" rx="10" fill="#0f3460" stroke="#e94560" stroke-width="2"/>
+  
+  <!-- Chest Panel -->
+  <rect x="80" y="130" width="40" height="30" rx="5" fill="#1a1a2e" stroke="#e94560" stroke-width="1"/>
+  
+  <!-- KYZKO Text -->
+  <text x="100" y="145" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#e94560" text-anchor="middle">KYZKO</text>
+  <text x="100" y="155" font-family="Arial, sans-serif" font-size="8" fill="#ffffff" text-anchor="middle">BOT</text>
+  
+  <!-- Arms -->
+  <rect x="45" y="125" width="25" height="12" rx="6" fill="#0f3460" stroke="#e94560" stroke-width="2"/>
+  <rect x="130" y="125" width="25" height="12" rx="6" fill="#0f3460" stroke="#e94560" stroke-width="2"/>
+  
+  <!-- Gaming Controller Icons on Arms -->
+  <circle cx="57" cy="131" r="3" fill="#e94560"/>
+  <circle cx="143" cy="131" r="3" fill="#e94560"/>
+  
+  <!-- Lords Mobile Crown -->
+  <polygon points="100,15 95,25 105,25" fill="#ffd700" stroke="#ff8c00" stroke-width="1"/>
+  <circle cx="100" cy="20" r="2" fill="#ff8c00"/>
+</svg>

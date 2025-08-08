@@ -1,0 +1,43 @@
+📁 INSTRUCCIONES PARA SUBIR IMÁGENES DE MONSTRUOS
+
+🔍 ENCONTRAR EL PANEL DE ARCHIVOS:
+1. Busca el icono de carpeta 📁 en el lado IZQUIERDO de la pantalla
+2. Haz clic en ese icono para abrir el panel de archivos
+3. Si no lo ves, busca tres líneas horizontales (menú hamburguesa) ≡
+
+📤 SUBIR IMÁGENES:
+1. Una vez que veas el panel de archivos, navega a: images → monsters
+2. Arrastra y suelta tus archivos JPG directamente en esa carpeta
+3. O usa el botón "Upload" si está disponible
+
+📝 NOMBRES EXACTOS REQUERIDOS (minúsculas):
+serpiente.jpg
+ballena.jpg
+necrosis.jpg
+gargantua.jpg
+terrospin.jpg
+apetito.jpg
+saberfang.jpg
+megalarva.jpg
+titan.jpg
+noceros.jpg
+abeja_reina.jpg
+caballo.jpg
+grifo.jpg
+bestia.jpg
+drider.jpg
+chaman.jpg
+muerte.jpg
+moai.jpg
+guiverno.jpg
+alanegra.jpg
+alaescarcha.jpg
+buho.jpg
+rugido.jpg
+gorila.jpg
+
+✅ UNA VEZ SUBIDAS:
+El bot automáticamente detectará las imágenes cuando los usuarios usen:
+/monstruitos [nombre]
+
+Ejemplo: /monstruitos serpiente enviará la imagen + héroes recomendados

@@ -1,0 +1,45 @@
+🖼️ IMÁGENES ADICIONALES PARA COMANDOS
+
+Ya configuré los comandos para usar imágenes. Ahora puedes subir imágenes a estas carpetas:
+
+📂 **images/laberinto/**
+- `mapa_laberinto.jpg` - Mapa completo del laberinto
+- `entrada_laberinto.jpg` - Imagen de la entrada  
+- `tesoro_laberinto.jpg` - Cofres del tesoro
+- `jefe_laberinto.jpg` - Boss final del laberinto
+- `estrategia_laberinto.jpg` - Diagrama de estrategia
+
+📂 **images/magnate/**
+- `magnate_menu.jpg` - Pantalla principal del magnate
+- `magnate_dados.jpg` - Tablero de dados
+- `magnate_propiedades.jpg` - Propiedades del juego
+- `magnate_premio.jpg` - Premios y recompensas
+- `magnate_estrategia.jpg` - Tips de estrategia
+
+📂 **images/calendario/**
+- `calendario_eventos.jpg` - Calendario mensual completo
+- `evento_reino.jpg` - Eventos de reino
+- `evento_guild.jpg` - Eventos de guild
+- `evento_kvk.jpg` - Kingdom vs Kingdom
+- `evento_coliseo.jpg` - Coliseo
+- `evento_dragon_arena.jpg` - Dragon Arena
+- `evento_rally.jpg` - Rally event
+
+## ✅ ESTADO ACTUAL:
+✅ 24 imágenes de monstruos subidas y funcionando
+✅ Comandos actualizados para usar imágenes automáticamente
+✅ Si no hay imagen, el comando funciona normal (solo texto)
+✅ Si hay imagen, se envía junto con la información
+
+## 🔧 CÓMO FUNCIONA:
+- `/laberinto` buscará `mapa_laberinto.jpg` y la enviará con los consejos
+- `/magnate` buscará `magnate_menu.jpg` y la enviará con las estrategias  
+- `/calendario` buscará `calendario_eventos.jpg` y la enviará con los eventos
+
+## 📤 PARA SUBIR:
+1. Ve al panel de archivos (icono de carpeta 📁)
+2. Navega a la carpeta correspondiente
+3. Arrastra y suelta tus imágenes JPG
+4. ¡El bot automáticamente las detectará!
+
+¡Todos los comandos están listos para usar imágenes!
